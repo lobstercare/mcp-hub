@@ -187,7 +187,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [AbdelStark/nostr-mcp](https://github.com/AbdelStark/nostr-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Nostr protocol integration for posting notes
 - [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - X/Twitter data platform — MCP server, 76 REST API endpoints, 20 extraction tools
 - [Autoposting-ai/autoposting-mcp](https://github.com/Autoposting-ai/autoposting-mcp) ☁️ - Remote MCP server for Autoposting — schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube from any MCP client
-- [MimikFlow](https://mimikflow.com/features/mcp) ☁️ - Official hosted MCP server for sales prospecting: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings. Streamable HTTP at `https://mimikflow.com/api/mcp`, OAuth 2.1.
+- [MimikFlow](https://mimikflow.com/features/mcp) ☁️ - Official hosted MCP server for sales prospecting: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. Streamable HTTP at `https://mimikflow.com/api/mcp`, OAuth 2.1.
 
 ### 🖥️ <a name="developer-tools"></a>Developer Tools
 
