@@ -190,6 +190,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
 ### 🖥️ <a name="developer-tools"></a>Developer Tools
 
+- [aistudio12/socialmediascraper-mcp-node](https://github.com/aistudio12/socialmediascraper-mcp-node) 🏠 - Experimental MIT local stdio adapter: search/inspect a dated 197-operation social-data catalog and preview unsent requests before optional prepaid retrieval. Four tools; paid execution disabled and process budget 0 by default (estimate, not billing cap). [Setup](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
 - [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> 🏠 - Figma data access for design implementation
 - [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Kubernetes management and operations
 - [kubestellar/console kc-agent](https://github.com/kubestellar/console) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" width="16" height="16"/> 🏠 - Multi-cluster Kubernetes dashboard MCP server bridging AI agents to kubeconfig, cluster management, policies, and 20+ CNCF project integrations
