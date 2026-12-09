@@ -270,6 +270,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
 - [twzrd-sol/twzrd-agent-intel](https://github.com/twzrd-sol/wzrd-final/tree/main/packages/twzrd-agent-intel) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Solana-native agent trust scoring via x402 micropayments — free on-chain preflight checks and paid signed trust receipts settled in under 1 second at intel.twzrd.xyz/mcp
 - [FilingFirehose](https://filingfirehose.com/mcp) ☁️ - Hosted SEC EDGAR MCP for any US ticker — 8-K body-text parsing, 10-K / 10-Q / S-3 / 13D reads, forensic risk scores (LOW/MODERATE/ELEVATED/HIGH), and cyber-incident tracking. Remote endpoint at https://filingfirehose.com/mcp
+- [Unhidea Wall Street Research](https://unhidea.com/en/mcp) ☁️ - Remote Streamable HTTP & OAuth 2.0 MCP server (`https://mcp.unhidea.com/mcp`) providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, sourced target-price/forecast history, and point-in-time research replay
 ### 🛠️ <a name="utilities"></a>Utilities
 
 - [githejie/mcp-server-calculator](https://github.com/githejie/mcp-server-calculator) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Calculator for precise numerical calculations
