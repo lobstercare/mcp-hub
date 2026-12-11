@@ -124,6 +124,7 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Intégration WhatsApp pour la recherche de messages, de contacts et l'envoi de messages via l'API WhatsApp Web
 - [adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Interaction avec la recherche et le fil d'actualité Twitter
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Gestion des emails avec détection de suivi
+- [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai) ☁️ - Serveur MCP officiel hébergé pour vérifier les adresses e-mail, rechercher des contacts avec FairMatch et consulter les résultats et le solde de crédits. Compte FairValid requis ; authentification OAuth ou clé API limitée.
 
 ### 🖥️ <a name="outils-de-développement"></a>Outils de développement
 
