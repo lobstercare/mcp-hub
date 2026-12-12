@@ -124,6 +124,7 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Intégration WhatsApp pour la recherche de messages, de contacts et l'envoi de messages via l'API WhatsApp Web
 - [adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Interaction avec la recherche et le fil d'actualité Twitter
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Gestion des emails avec détection de suivi
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) ☁️ - Serveur MCP distant Streamable HTTP officiel (`https://mcpmails.com/mcp`, 85+ outils) pour envoyer du courrier physique USPS (cartes postales, lettres First-Class, Certified Mail avec accusé électronique, chèques MICR, campagnes CSV et EDDM) et gérer des flottes e-mail sur domaine personnalisé avec paiement Stripe ou HTTP x402 Base USDC
 
 ### 🖥️ <a name="outils-de-développement"></a>Outils de développement
 
