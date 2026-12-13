@@ -124,6 +124,7 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Intégration WhatsApp pour la recherche de messages, de contacts et l'envoi de messages via l'API WhatsApp Web
 - [adhikasp/mcp-twikit](https://github.com/adhikasp/mcp-twikit) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Interaction avec la recherche et le fil d'actualité Twitter
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Gestion des emails avec détection de suivi
+- [Lead Scorer MCP](https://lead-scorer.com/fr/mcp-server) ☁️ - Pilotez le marketing et les ventes B2B depuis votre agent IA. Surveillez les posts et commentaires, programmez les contenus LinkedIn validés, qualifiez les prospects par offre et suivez les opportunités jusqu’à la signature. [Streamable HTTP hébergé](https://mcp.lead-scorer.com/mcp) avec OAuth et [plugin de 32 compétences](https://github.com/nymphar-ai/lead-scorer-plugin) en option.
 
 ### 🖥️ <a name="outils-de-développement"></a>Outils de développement
 
