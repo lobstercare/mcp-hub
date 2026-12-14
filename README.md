@@ -231,6 +231,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Seamless document format conversion using Pandoc, supporting Markdown, HTML, PDF, DOCX, CSV and more
 - [connerlambden/bgpt-mcp](https://github.com/connerlambden/bgpt-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="16" height="16"/> ☁️ - Search scientific papers with structured experimental data (methods, results, sample sizes, quality scores) extracted from full-text studies
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 ☁️ - State-of-the-art long-term memory for AI agents with built-in MCP server, supporting semantic, graph, and temporal retrieval strategies
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) ☁️ - Zero-auth Remote Streamable HTTP MCP server ([healthvietnam.com/mcp](https://healthvietnam.com/mcp)) offering 5 read-only clinical and medical knowledge tools: 8-language health topic search, 2-level medical knowledge graph, and 13 WHO Asia-Pacific clinical calculators, paired with 5 installable `SKILL.md` skills and 16 browser-private calculators.
 
 ### 🗺️ <a name="location-services"></a>Location Services
 
