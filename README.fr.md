@@ -160,6 +160,7 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [cohere/cohere-mcp-server](https://github.com/cohere/cohere-mcp-server) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> ☁️ - Accès aux modèles et API Cohere
 - [calclavia/mcp-obsidian](https://github.com/calclavia/mcp-obsidian) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> 🏠 - Lire et rechercher dans votre coffre-fort Obsidian ou tout répertoire contenant des notes Markdown
 - [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Conversion transparente de formats de documents utilisant Pandoc, prenant en charge Markdown, HTML, PDF, DOCX, CSV et plus
+- [awehq/awe-mcp](https://github.com/awehq/awe-mcp) ☁️ - Assistant personnel MCP — mémoire, calendrier, mail, fichiers, rappels et courses navigateur sur votre ordinateur. HTTP Streamable distant + OAuth sur [mcp.awe.run/mcp](https://mcp.awe.run/mcp)
 
 ### 🗺️ <a name="services-de-localisation"></a>Services de localisation
 
