@@ -107,6 +107,8 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [apify/mcp-server-rag-web-browser](https://github.com/apify/mcp-server-rag-web-browser) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Recherches web, extraction d'URL et retour de contenu en Markdown
 - [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Recherche Airbnb et obtention de détails sur les annonces
 - [mcp/aws-kb-retrieval-server](https://hub.docker.com/r/mcp/aws-kb-retrieval-server) ⭐ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Serveur MCP pour récupérer des informations de la Base de Connaissances AWS en utilisant le Runtime de l'Agent Bedrock
+- [SeoByAgents](https://seobyagents.com/docs) ☁️ - Recherche de mots-clés, résultats de recherche, backlinks et visibilité dans les réponses IA ; OAuth ou clé API et crédits payants.
+
 
 ### 🔄 <a name="contrôle-de-version"></a>Contrôle de version
 
