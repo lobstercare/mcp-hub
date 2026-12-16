@@ -252,6 +252,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="16" height="16"/> 🏠 - Unity3D Game Engine integration
 - [sawa-zen/vrchat-mcp](https://github.com/sawa-zen/vrchat-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> 🏠 - VRChat API interaction for friends, worlds, and avatars
 - [varunneal/spotify-mcp](https://github.com/varunneal/spotify-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Allows an LLM to control and use Spotify
+- [lpm-ai/vodkagta-mcp](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
 
 ### 💰 <a name="finance"></a>Finance
 
