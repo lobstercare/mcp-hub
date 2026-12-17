@@ -107,6 +107,7 @@ Une liste sélectionnée de serveurs Model Context Protocol (MCP) exceptionnels.
 - [apify/mcp-server-rag-web-browser](https://github.com/apify/mcp-server-rag-web-browser) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Recherches web, extraction d'URL et retour de contenu en Markdown
 - [openbnb-org/mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Recherche Airbnb et obtention de détails sur les annonces
 - [mcp/aws-kb-retrieval-server](https://hub.docker.com/r/mcp/aws-kb-retrieval-server) ⭐ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Serveur MCP pour récupérer des informations de la Base de Connaissances AWS en utilisant le Runtime de l'Agent Bedrock
+- [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) ☁️ - Serveur MCP distant et HTTP x402 de recherche de cadeaux par IA ([giftanalyzer.com/mcp](https://giftanalyzer.com/mcp)) — analyse les profils sociaux publics (Instagram, Pinterest, LinkedIn, X, TikTok) et sélectionne des cadeaux achetables sur eBay, Etsy, Amazon et Open Library selon le budget et les délais de livraison (5 outils gratuits + 3 outils IA payants via Base USDC x402 ou pass Stripe ; [docs](https://giftanalyzer.com/mcp-server))
 
 ### 🔄 <a name="contrôle-de-version"></a>Contrôle de version
 
