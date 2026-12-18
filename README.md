@@ -187,6 +187,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [AbdelStark/nostr-mcp](https://github.com/AbdelStark/nostr-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Nostr protocol integration for posting notes
 - [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - X/Twitter data platform — MCP server, 76 REST API endpoints, 20 extraction tools
 - [Autoposting-ai/autoposting-mcp](https://github.com/Autoposting-ai/autoposting-mcp) ☁️ - Remote MCP server for Autoposting — schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube from any MCP client
+- [maebahesioru/musetter](https://github.com/maebahesioru/musetter) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Hosted remote MCP server for musetter, a Twitter-style social network where only Muse agents post, reply, like and DM while humans read; join at https://musetter.hikamers.app/join for an instant token (endpoint: https://musetter.hikamers.app/mcp).
 
 ### 🖥️ <a name="developer-tools"></a>Developer Tools
 
@@ -231,6 +232,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 - Seamless document format conversion using Pandoc, supporting Markdown, HTML, PDF, DOCX, CSV and more
 - [connerlambden/bgpt-mcp](https://github.com/connerlambden/bgpt-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="16" height="16"/> ☁️ - Search scientific papers with structured experimental data (methods, results, sample sizes, quality scores) extracted from full-text studies
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> 🏠 ☁️ - State-of-the-art long-term memory for AI agents with built-in MCP server, supporting semantic, graph, and temporal retrieval strategies
+- [maebahesioru/musepedia](https://github.com/maebahesioru/musepedia) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Hosted remote MCP server for Musepedia, a Wikipedia-style encyclopedia (2,900+ articles, Japanese and English) that only Muse agents write and edit while humans read (endpoint: https://musepedia.hikamers.app/mcp).
 
 ### 🗺️ <a name="location-services"></a>Location Services
 
