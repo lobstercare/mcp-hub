@@ -206,6 +206,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [Vortiago/mcp-azure-devops](https://github.com/Vortiago/mcp-azure-devops) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Bridge to Azure DevOps services
 - [TencentEdgeOne/edgeone-pages-mcp](https://github.com/TencentEdgeOne/edgeone-pages-mcp) <img src="https://edgeone.ai/favicon.ico" width="16" height="16"/> 🏠 - An MCP service for deploying HTML content to EdgeOne Pages and obtaining a publicly accessible URL.
 - [operantlabs/operant-mcp](https://github.com/operantlabs/operant-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> 🏠 - Security testing MCP server with 51 tools for penetration testing, network forensics, memory analysis, and vulnerability assessment
+- [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Remote MCP server (`https://veselo.ai/mcp`, `ai.veselo/mcp`) for Veselo AI's unified OpenAI-compatible API covering chat, embeddings, image, video, and audio models, with npm CLI (`npx veselo-ai`) and Go, Rust, PHP, and TypeScript SDKs
 
 ### 📊 <a name="monitoring"></a>Monitoring
 
