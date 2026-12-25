@@ -302,6 +302,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live campaign data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
 - [Humanizer PRO](https://github.com/khadinakbaronline/humanizer-pro-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> - Transforms AI-generated text into natural, human-sounding content with stealth, academic, and SEO modes. Includes AI detection scanning. [Website](https://texthumanizer.pro)
 - [estevecastells/domscan-mcp](https://github.com/estevecastells/domscan-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Domain intelligence: availability, DNS, WHOIS/RDAP, SSL, subdomains, valuation, email security, and typosquatting/brand protection
+- [BumpIntoPresent/bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) ☁️ - All 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI & hardware DSP tools from tools.bump.fm over Streamable HTTP MCP (+ 8 modular Agent Skills).
 
 ## Frameworks
 
