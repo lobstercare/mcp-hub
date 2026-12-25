@@ -187,6 +187,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [AbdelStark/nostr-mcp](https://github.com/AbdelStark/nostr-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Nostr protocol integration for posting notes
 - [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - X/Twitter data platform — MCP server, 76 REST API endpoints, 20 extraction tools
 - [Autoposting-ai/autoposting-mcp](https://github.com/Autoposting-ai/autoposting-mcp) ☁️ - Remote MCP server for Autoposting — schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube from any MCP client
+- [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) ⭐ ☁️ - Official remote MCP server (`https://connect-mcp.eventtia.com/mcp`, Streamable HTTP, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
 
 ### 🖥️ <a name="developer-tools"></a>Developer Tools
 
@@ -325,3 +326,4 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to add or upda
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+
