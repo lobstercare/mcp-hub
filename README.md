@@ -303,6 +303,8 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 - [Humanizer PRO](https://github.com/khadinakbaronline/humanizer-pro-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> - Transforms AI-generated text into natural, human-sounding content with stealth, academic, and SEO modes. Includes AI detection scanning. [Website](https://texthumanizer.pro)
 - [estevecastells/domscan-mcp](https://github.com/estevecastells/domscan-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - Domain intelligence: availability, DNS, WHOIS/RDAP, SSL, subdomains, valuation, email security, and typosquatting/brand protection
 
+- [langgoo5249-a11y/vidtidy-mcp](https://github.com/langgoo5249-a11y/vidtidy-mcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="16" height="16"/> ☁️ - VidTidy remote MCP server (https://mcp.vidtidy.cn/mcp) for cleaning up your own videos: subtitle/watermark removal, HD restoration and AI authenticity checks
+
 ## Frameworks
 
 - [hannesrudolph/fastmcp](https://github.com/hannesrudolph/fastmcp) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="16" height="16"/> - Python framework for building MCP servers with FastAPI
